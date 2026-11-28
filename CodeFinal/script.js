@@ -507,25 +507,25 @@ function trySpawn(beat) {
 
     switch (cue.beat) {
       case 21.5:
-        img.src = "Pistolelinks.png";
-        img2.src = "SilPistolelinks.jpg";
+        img.src = "CodeFinal/Pistolelinks.png";
+        img2.src = "CodeFinal/SilPistolelinks.jpg";
         r--;
         break;
 
       case 37:
-        img.src = "Pistolerechts.png";
-        img2.src = "SilPistolerechts.jpg";
+        img.src = "CodeFinal/Pistolerechts.png";
+        img2.src = "CodeFinal/SilPistolerechts.jpg";
         r--;
         break;
       case 326.0:
-        img.src = "Pistolelinks.png";
-        img2.src = "SilPistolelinks.jpg";
+        img.src = "CodeFinal/Pistolelinks.png";
+        img2.src = "CodeFinal/SilPistolelinks.jpg";
         r--;
         break;
 
       case 331.5:
-        img.src = "Pistolerechts.png";
-        img2.src = "SilPistolerechts.jpg";
+        img.src = "CodeFinal/Pistolerechts.png";
+        img2.src = "CodeFinal/SilPistolerechts.jpg";
         r--;
         break;
     }
@@ -533,68 +533,68 @@ function trySpawn(beat) {
     switch (cue.pose) {
 
       case "sprung":
-        img.src = "Sprung.png";
-        img2.src = "SilSprung.jpg";
+        img.src = "CodeFinal/Sprung.png";
+        img2.src = "CodeFinal/SilSprung.jpg";
         r--;
         break;
 
       case "suchen-links":
-        img.src = "suchenlinks.png";
-        img2.src = "SilSuchenlinks.jpg";
+        img.src = "CodeFinal/suchenlinks.png";
+        img2.src = "CodeFinal/SilSuchenlinks.jpg";
         r--;
         break;
 
       case "suchen-rechts":
-        img.src = "suchenrechts.png";
-        img2.src = "SilSuchenrechts.jpg";
+        img.src = "CodeFinal/suchenrechts.png";
+        img2.src = "CodeFinal/SilSuchenrechts.jpg";
         r--;
         break;
 
       case "ballett":
-        img.src = "Ballett.png";
-        img2.src = "SilBallett.jpg";
+        img.src = "CodeFinal/Ballett.png";
+        img2.src = "CodeFinal/SilBallett.jpg";
         r--;
         break;
 
       case "ballett-o":
-        img.src = "BallettO.png";
-        img2.src = "SilBallettO.jpg";
+        img.src = "CodeFinal/BallettO.png";
+        img2.src = "CodeFinal/SilBallettO.jpg";
         r--;
         break;
 
       case "zickzack":
-        img.src = "Zickzack.gif";
-        img2.src = "SilZickzack2.jpg";
+        img.src = "CodeFinal/Zickzack.gif";
+        img2.src = "CodeFinal/SilZickzack2.jpg";
         r--;
         break;
 
       case "da-links":
-        img.src = "Dalinks.png";
-        img2.src = "SilDalinks.jpg";
+        img.src = "CodeFinal/Dalinks.png";
+        img2.src = "CodeFinal/SilDalinks.jpg";
         r--;
         break;
 
       case "da-rechts":
-        img.src = "Darechts.png";
-        img2.src = "SilDarechts.jpg";
+        img.src = "CodeFinal/Darechts.png";
+        img2.src = "CodeFinal/SilDarechts.jpg";
         r--;
         break;
 
       case "yippie-links":
-        img.src = "Yippielinks.png";
-        img2.src = "SilYippielinks.jpg";
+        img.src = "CodeFinal/Yippielinks.png";
+        img2.src = "CodeFinal/SilYippielinks.jpg";
         r--;
         break;
 
       case "yippie-rechts":
-        img.src = "YippieRechts.png";
-        img2.src = "SilYippieRechts.png";
+        img.src = "CodeFinal/YippieRechts.png";
+        img2.src = "CodeFinal/SilYippieRechts.png";
         r--;
         break;
 
       case "knie-links":
-        img.src = "Knie.png";
-        img2.src = "SilKnie.jpg";
+        img.src = "CodeFinal/Knie.png";
+        img2.src = "CodeFinal/SilKnie.jpg";
         r--;
         break;
     }
