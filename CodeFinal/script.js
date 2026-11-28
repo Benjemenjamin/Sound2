@@ -1,5 +1,44 @@
 // const { createElement } = require("react");
+let youtubePlayer;
 
+const tag = document.createElement("script");
+tag.src = "https://www.youtube.com/iframe_api";
+document.head.appendChild(tag);
+
+window.onYouTubeIframeAPIReady = function () {
+  youtubePlayer = new YT.Player("youtube-player", {
+    height: "315",
+    width: "560",
+    videoId: "5lU3irbdcyw",
+    playerVars: {
+      playsinline: 1
+    },
+    events: {
+      onReady: onPlayerReady,
+      onStateChange: onPlayerStateChange
+    }
+  });
+};
+
+function onPlayerReady(event) {
+  console.log("YouTube-Player ist bereit");
+}
+let gameStarted = false;
+function onPlayerStateChange(event) {
+  if (event.data === YT.PlayerState.PLAYING) {
+    console.log("Video spielt!");
+    GameStart();
+    gameStarted
+  }
+
+  if (
+    event.data === YT.PlayerState.PAUSED ||
+    event.data === YT.PlayerState.BUFFERING ||
+    event.data === YT.PlayerState.ENDED
+  ) {
+
+  }
+}
 
 const videoElement = document.getElementById('video');
 const canvas = document.getElementById('canvas');
@@ -51,7 +90,14 @@ let history = [];
   camera.start();
 
   // addPoseButton.addEventListener('click', addPose); // add pose button
-  startButton.addEventListener('click', GameStart);
+  // startButton.addEventListener('click', GameStart);
+  startButton.addEventListener("click", () => {
+    youtubePlayer.playVideo();
+  });
+  
+
+
+
   leaderBoardButtonH.addEventListener('click', showLeaderBoardH);
   leaderBoardButtonA.addEventListener('click', showLeaderBoardA);
   leaderBoardButtonT.addEventListener('click', showLeaderBoardT);
@@ -171,8 +217,8 @@ function GameStart() {
   // document.getElementById("leaderboardMenu").style.display = "none";
   // document.getElementById("game").style.display = "block";
   console.log("Hello");
-  Audio.currentTime = 0;
-  Audio.play()
+  // Audio.currentTime = 0;
+  // Audio.play()
   GameLoop()
 }
 
@@ -181,7 +227,8 @@ function GamePause() {
 }
 
 function GameLoop() {
-  const time = Audio.currentTime
+  // const time = Audio.currentTime
+  const time = youtubePlayer.getCurrentTime();
   let beat = time / 0.530973451 * 2.0 //Achtel 
   checkPoseTiming(beat);
   trySpawn(beat);
