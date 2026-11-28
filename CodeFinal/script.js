@@ -8,6 +8,7 @@ const poseNameInput = document.getElementById('poseName');
 const addPoseButton = document.getElementById('addPoseButton');
 const saveButton = document.getElementById('saveButton');
 const fileInput = document.getElementById("file-input");
+
 const startButton = document.getElementById("startButton")
 const leaderBoardButtonH = document.getElementById("leaderBoardButtonH")
 const leaderBoardButtonA = document.getElementById("leaderBoardButtonA")
@@ -57,6 +58,7 @@ let history = [];
   leaderBoardButtonP.addEventListener('click', showLeaderBoardP);
   // pauseButton.addEventListener('click', GamePause);
   fileInput.addEventListener('change', loadPoseLibrary); // load pose library input
+  getPoseLibrary();
   // saveButton.addEventListener('click', savePoseLibrary); // save pose library button
 })();
 
@@ -960,6 +962,25 @@ function loadPoseLibrary() {
     });
 
     fileReader.readAsText(file);
+  }
+}
+
+async function getPoseLibrary() {
+  try {
+    const response = await fetch("./pose-library (23).json");
+
+    if (!response.ok) {
+      throw new Error("Fehler beim Laden der Pose Library");
+    }
+
+    const data = await response.json();
+
+    poseLibrary = new Map(Object.entries(data));
+
+    console.log("Pose library loaded successfully");
+
+  } catch (error) {
+    console.error("Fehler:", error);
   }
 }
 
