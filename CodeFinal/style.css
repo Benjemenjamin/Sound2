@@ -3,6 +3,7 @@ body {
   overflow-x: hidden;
   overflow-y: hidden;
   background: rgb(240, 141, 202);
+  zoom: 0.9;
 }
 
 img {
@@ -27,15 +28,15 @@ img {
   top: 40%;
   left: 50%; */
   /* transform: translate(-50%, -50%); */
-   display: block;
+  display: block;
   position: relative;
-  margin: 10px 0;
+  margin: 2px 0;
 }
 
 video,
 canvas {
-z-index: 1000;
-  width: 900px;
+  z-index: 1000;
+  width: 55%;
   height: auto;
 }
 
@@ -129,7 +130,7 @@ position: absolute;
 }
 
 .Ödipus {
-position: absolute;
+  position: absolute;
   top: 12%;
   left: 81%;
   transform: translate(-50%, -50%);
@@ -156,42 +157,42 @@ position: absolute;
 }
 
 .R {
-position: absolute;
+  position: absolute;
   top: 30%;
   left: 66.5%;
   transform: translate(-50%, -50%);
   font-size: 5.0em;
-  font-family:fantasy;
+  font-family: fantasy;
 
 }
 
 .U {
-position: absolute;
+  position: absolute;
   top: 30%;
   left: 75.5%;
   transform: translate(-50%, -50%);
   font-size: 5.0em;
-  font-family:fantasy;
+  font-family: fantasy;
 
 }
 
 .S {
-position: absolute;
+  position: absolute;
   top: 30%;
   left: 84.5%;
   transform: translate(-50%, -50%);
   font-size: 5.0em;
-  font-family:fantasy;
+  font-family: fantasy;
 
 }
 
 .H {
-position: absolute;
+  position: absolute;
   top: 30%;
   left: 94.5%;
   transform: translate(-50%, -50%);
   font-size: 5.0em;
-  font-family:fantasy;
+  font-family: fantasy;
 
 }
 
@@ -219,56 +220,56 @@ input[type="file"]::file-selector-button {
    ============================== */
 
 .menuOverlay {
-    position: fixed;
-    inset: 0;
-    z-index: 10000;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 
-    box-sizing: border-box;
-    padding: 24px;
-    overflow-y: auto;
+  box-sizing: border-box;
+  padding: 24px;
+  overflow-y: auto;
 
-    background: rgba(10, 12, 25, 0.96);
-    color: white;
-    text-align: center;
+  background: rgba(10, 12, 25, 0.96);
+  color: white;
+  text-align: center;
 }
 
 /* Überschriften im Menü */
 
 .menuOverlay h1 {
-    margin: 0 0 20px;
-    font-size: clamp(28px, 5vw, 48px);
+  margin: 0 0 20px;
+  font-size: clamp(28px, 5vw, 48px);
 }
 
 .menuOverlay h2 {
-    margin: 0;
-    font-size: clamp(24px, 4vw, 36px);
+  margin: 0;
+  font-size: clamp(24px, 4vw, 36px);
 }
 
 /* Menü-Buttons */
 
 .menuOverlay button {
-    box-sizing: border-box;
-    width: min(280px, 85vw);
-    padding: 12px 24px;
+  box-sizing: border-box;
+  width: min(280px, 85vw);
+  padding: 12px 24px;
 
-    border: 1px solid #777;
-    border-radius: 8px;
+  border: 1px solid #777;
+  border-radius: 8px;
 
-    background: #eee;
-    color: #222;
+  background: #eee;
+  color: #222;
 
-    font-size: 18px;
-    cursor: pointer;
+  font-size: 18px;
+  cursor: pointer;
 }
 
 .menuOverlay button:hover {
-    background: #ccc;
+  background: #ccc;
 }
 
 
@@ -277,37 +278,37 @@ input[type="file"]::file-selector-button {
    ============================== */
 
 #leaderboard {
-    box-sizing: border-box;
-    width: min(600px, 90vw);
-    max-width: 100%;
-    margin: 0;
-    padding: 20px;
+  box-sizing: border-box;
+  width: min(600px, 90vw);
+  max-width: 100%;
+  margin: 0;
+  padding: 20px;
 
-    border-radius: 12px;
-    background: #1e1e2f;
-    color: white;
-    text-align: center;
+  border-radius: 12px;
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
 }
 
 #leaderboardTitle {
-    margin: 0 0 16px;
+  margin: 0 0 16px;
 }
 
 #leaderboard table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: center;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
 }
 
 #leaderboard th,
 #leaderboard td {
-    padding: 10px;
-    border-bottom: 1px solid #44445a;
-    text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #44445a;
+  text-align: center;
 }
 
 #leaderboard th {
-    color: #aab8ff;
+  color: #aab8ff;
 }
 
 /* #leaderboard tbody tr:first-child {
@@ -319,25 +320,25 @@ input[type="file"]::file-selector-button {
 
 /* 1. Platz – Gold */
 #leaderboard tbody tr:nth-child(1) {
-    color: #ffd166;
-    font-weight: bold;
-    font-size:2cap;
+  color: #ffd166;
+  font-weight: bold;
+  font-size: 2cap;
 }
 
 /* 2. Platz – Silber */
 #leaderboard tbody tr:nth-child(2) {
-    font-weight: bold;
-    /* font-size:2.2cap; */
+  font-weight: bold;
+  /* font-size:2.2cap; */
 }
 
 /* 3. Platz – Bronze */
 #leaderboard tbody tr:nth-child(3) {
-    font-weight: bold;
-    /* font-size:2cap; */
+  font-weight: bold;
+  /* font-size:2cap; */
 }
 
 #leaderboard tbody tr:hover {
-    background: #2c2c43;
+  background: #2c2c43;
 }
 
 
@@ -346,95 +347,119 @@ input[type="file"]::file-selector-button {
    ============================== */
 
 @media (max-width: 600px) {
-    .menuOverlay {
-        gap: 14px;
-        padding: 16px;
-    }
+  .menuOverlay {
+    gap: 14px;
+    padding: 16px;
+  }
 
-    #leaderboard {
-        padding: 12px;
-    }
+  #leaderboard {
+    padding: 12px;
+  }
 
-    #leaderboard th,
-    #leaderboard td {
-        padding: 7px 5px;
-        font-size: 14px;
-    }
+  #leaderboard th,
+  #leaderboard td {
+    padding: 7px 5px;
+    font-size: 14px;
+  }
 }
 
 /* Leaderboard mittig im Overlay platzieren */
 #leaderboardMenu {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* Leaderboard-Box selbst zentrieren */
 #leaderboardMenu #leaderboard {
-    width: min(600px, 90vw);
-    max-width: 100%;
-    margin: 0;
-    box-sizing: border-box;
+  width: min(600px, 90vw);
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 /* Überschrift des Leaderboards */
-#leaderboardMenu > h2 {
-    text-align: center;
+#leaderboardMenu>h2 {
+  text-align: center;
 }
 
 /* Alle Leaderboards gleich breit und zentriert */
 #leaderboardMenu #leaderboard {
-    width: min(700px, 90vw);
-    margin: 0 auto;
-    box-sizing: border-box;
+  width: min(700px, 90vw);
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 /* Einheitliche Spaltenbreite für alle Ranglisten */
 #leaderboardMenu #leaderboard table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
 }
 
 /* Lange Namen oder Werte sollen das Layout nicht verschieben */
 #leaderboardMenu #leaderboard th,
 #leaderboardMenu #leaderboard td {
-    overflow-wrap: anywhere;
-    padding: 10px;
-    text-align: center;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  text-align: center;
 }
 
 /* Alle Leaderboard-Buttons */
 #leaderboardMenu .leaderBoardButton {
-    background-color: #343450;
-    color: white;
+  background-color: #343450;
+  color: white;
 
-    border: 2px solid #7777aa;
-    border-radius: 8px;
+  border: 2px solid #7777aa;
+  border-radius: 8px;
 
-    padding: 10px 16px;
-    margin: 5px;
+  padding: 10px 16px;
+  margin: 5px;
 
-    font-size: 20px;
-    cursor: pointer;
+  font-size: 20px;
+  cursor: pointer;
 }
 
 /* Wenn man mit der Maus darüberfährt */
 #leaderboardMenu .leaderBoardButton:hover {
-    background-color: #505078;
-    border-color: #aab8ff;
+  background-color: #505078;
+  border-color: #aab8ff;
 }
 
 /* Wenn man einen Button anklickt */
 #leaderboardMenu .leaderBoardButton:active {
-    background-color: #25253a;
+  background-color: #25253a;
 }
 
 #leaderboardMenu .leaderBoardButton.activeLeaderboard {
-    /* background-color: #25253a; */
-    border-color: #ffd166;
-    font-weight: 600;
+  /* background-color: #25253a; */
+  border-color: #ffd166;
+  font-weight: 600;
+}
+
+
+.game-layout {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* gap: 20px; */
+}
+
+#youtube-player {
+  width: 300px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+#youtube-player iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.game-layout button {
+  align-self: flex-start;
+  margin-bottom: 4px;
 }

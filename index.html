@@ -130,21 +130,20 @@
     <div class="Achtung">
         <p id="achtung"></p>
     </div>
-    <div class="container">
-        <video id="video" autoplay playsinline></video>
-        <canvas id="canvas"></canvas>
-    </div>
+    <div class="game-layout">
+        <div class="container">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
 
+        <button onclick="hideLeaderboard()">MENU</button>
+
+        <div id="youtube-player"></div>
+    </div>
     <!-- <div class="container">
         <input type="text" id="poseName" placeholder="pose name">:
         <button id="addPoseButton" class="button"><b>add</b> pose sample</button>
     </div> -->
-
-
-
-
-
-    <div id="youtube-player"></div>
     <!-- <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5lU3irbdcyw?si=3jb069p0DdXU35K9"
         title="YouTube video player" frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -152,7 +151,7 @@
 
 
 
-    <button id="startButton" class="startButton">START</button>
+    <!-- <button id="startButton" class="startButton">START</button> -->
 
 
     <!-- <button id="pauseButton" class="pauseButton">PAUSE</button> -->
@@ -186,8 +185,8 @@
 
     <div class="neu">
         <!-- <button id="saveButton" class="button"><b>save</b> pose library</button> -->
-        <label for="file-input" class="button"><b>load</b> pose library</label>
-        <input type="file" id="file-input" name="file-input" accept=".json" />
+        <!-- <label for="file-input" class="button"><b>load</b> pose library</label>
+        <input type="file" id="file-input" name="file-input" accept=".json" /> -->
     </div>
     <!-- Hauptmenü -->
     <div id="mainMenu" class="menuOverlay">
@@ -225,7 +224,7 @@
 
         <button onclick="hideLeaderboard()">BACK</button>
     </div>
-    <button onclick="hideLeaderboard()">MENU</button>
+
 </body>
 
 

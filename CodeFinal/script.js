@@ -7,8 +7,8 @@ document.head.appendChild(tag);
 
 window.onYouTubeIframeAPIReady = function () {
   youtubePlayer = new YT.Player("youtube-player", {
-    height: "315",
-    width: "560",
+    height: "225",
+    width: "400",
     videoId: "5lU3irbdcyw",
     playerVars: {
       playsinline: 1
@@ -91,9 +91,9 @@ let history = [];
 
   // addPoseButton.addEventListener('click', addPose); // add pose button
   // startButton.addEventListener('click', GameStart);
-  startButton.addEventListener("click", () => {
-    youtubePlayer.playVideo();
-  });
+  // startButton.addEventListener("click", () => {
+  //   youtubePlayer.playVideo();
+  // });
   
 
 
@@ -103,7 +103,7 @@ let history = [];
   leaderBoardButtonT.addEventListener('click', showLeaderBoardT);
   leaderBoardButtonP.addEventListener('click', showLeaderBoardP);
   // pauseButton.addEventListener('click', GamePause);
-  fileInput.addEventListener('change', loadPoseLibrary); // load pose library input
+  // fileInput.addEventListener('change', loadPoseLibrary); // load pose library input
   getPoseLibrary();
   // saveButton.addEventListener('click', savePoseLibrary); // save pose library button
 })();
